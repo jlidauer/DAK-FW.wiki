@@ -1,8 +1,7 @@
 #Introduction
 This article describes what a double action keyboard is and how it works. I also added few pictures of my double action keyboard. 
 
-A double action keyboard has switches that have two physical positions (two steps) therefore 
-it is possible that one key has two different functions. For example when pressing a key 
+A double action keyboard has switches that have two physical positions (two steps). Each key has two different functions that can be accessed without pressing modifier keys. For example when pressing a key 
 only one step down the keyboard sends to the computer the key code of a normal key like `KEY_A` and if the same key is 
 pressed two steps down it sends the key code of a special character, like `ALTGR + KEY_9`.
  A double action switch works the same way as a double action button found on almost every digital camera, where the first step enables the autofocus and the second step triggers the shutter.
