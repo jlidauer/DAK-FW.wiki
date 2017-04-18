@@ -42,6 +42,6 @@ The modifier keys are programmed so that they lock down when a 'normal' key is p
 ## Conclusion
 After having used this keyboard for a while it has proven to be quite useful, since typing special character is so much easier than before, it is possible to type all special character without having to look at the keyboard at all. All in all I would say that the keyboard is better than the keyboard that I earlier used. Learning to type on a quite different layout has not been very hard.
  
-I think that this kind of keyboard could be also very useful in such languages which have exceptionally many characters. 
+I think that this kind of keyboard could be also very useful for such languages which have exceptionally many characters. 
 
 More pictures of my keyboard can be found [here](https://github.com/jlidauer/DAK/tree/master/photos).
