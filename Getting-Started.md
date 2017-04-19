@@ -110,7 +110,7 @@ struct Key keys[NUMBER_OF_KEYS] =
 ```
 Where for example `C5R3` is the name of the key defined earlier.
 
-###Uploading
+### Uploading
 Now that all thing are configured, we can upload the program on the Teensy. 
 To upload the code connect the Teensy to the computer and then go `Tools->Board:` and choose 
 your board. After that open `Tools->USB Type:` and choose `Keyboard`. Then just hit the 
